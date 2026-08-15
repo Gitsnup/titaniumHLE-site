@@ -1,0 +1,102 @@
+<!doctype html>
+<meta charset=utf-8>
+<title>touchHLE FAQ (frequently asked questions)</title>
+<meta name=viewport content="width=device-width, initial-scale=1, maximum-scale=1">
+<link rel="shortcut icon" href="icon.png">
+
+<style>
+* {
+  -webkit-box-sizing: border-box;
+     -moz-box-sizing: border-box;
+          box-sizing: border-box;
+}
+html {
+    background: black;
+    color: white;
+    font-family: Helvetica, Arial, sans-serif;
+}
+html, body {
+    padding: 0;
+    margin: 0;
+}
+main {
+    max-width: 640px;
+    padding: 5px;
+    margin: 0 auto;
+}
+a {
+    color: inherit;
+}
+p, li {
+    line-height: 1.25;
+}
+li {
+    margin-bottom: 0.5em;
+}
+</style>
+
+<main>
+
+<a href=/>titaniumHLE's</a> &gt; FAQ
+
+<h1><a href=/>titaniumHLE</a> FAQ</a></h1>
+
+<p>This page gives answers to some “not frequently asked questions” related to titaniumHLE. This page was last updated 2026-8-14.
+
+<h2 id=general>Questions</h2>
+
+<h3>What is titaniumHLE?</h3>
+
+<p>titaniumHLE is a fork of touchHLE; a high-level emulator for iPhone OS applications. For more information, please see <a href="https://github.com/touchHLE/touchHLE?tab=readme-ov-file#touchhle-high-level-emulator-for-iphone-os-apps">the README</a>.
+
+<h3>Can titaniumHLE run all iOS apps?</h3>
+
+<p>No. It can run the <a href="https://appdb.touchhle.org/">same number of games as touchHLE</a> of early (circa 2008~2011), 32-bit iPhone OS 2.x and 3.0 games for the iPhone and iPod touch. It does not support games for newer iOS versions, and the vast majority of games for these older versions do not currently work in touchHLE. Of course, this improves gradually over time with contributions from various developers.
+
+<h3>Will you add support for my favourite game?</h3>
+
+<p>I could perhaps, consider your requests. I am unsure if I could, however, so essentially... no, not yet.
+  
+<h3>Why doesn't titaniumHLE run modern iOS apps?</h3>
+
+This can be <a href="https://github.com/touchHLE/touchHLE/issues/181#issuecomment-1777098259">summarised</a> with three things:
+
+<ul>
+<li>Realistic expectations: It is already very difficult to get early (iPhone OS 2) games working, and each new iOS version we support will only increase the difficulty; the OS and apps for it only get more complex with time. 64-bit support first appears in iOS 7, but it would be a miracle if touchHLE could support even iOS 6.
+<li>Implementation simplicity: titaniumHLE's code assumes 32-bit throughout. Making it support both 32-bit and 64-bit would make many things more complicated.
+<li>Lack of interest in that era of apps: The touchHLE project exists to preserve an older, less cynical era of mobile gaming. By the time you have 64-bit-only iOS games coming out, the mobile app space had fully decayed into its current freemium economy where good games are rare. Moreover, later titles are usually available on Android too, and there's plenty of good emulation solutions for Android titles.
+</ul>
+
+<h3>Can titaniumHLE run on my device?</h3>
+
+<p>If it is a modern Windows or macOS computer, or an Android phone, most likely yes. If it is something else, there may be ways to get it to work, but we won't provide support for them. Note that touchHLE cannot itself run on iOS devices.
+
+<h3>Why does titaniumHLE not run on iOS?</h3>
+
+<p>Because this is an emulator for iOS applications, to put it simply.
+
+<h3>I tried to run some game. Why does the emulator crash immediately?</h3>
+
+<p>Most likely this game is not <a href="https://appdb.touchhle.org/">known to work in touchHLE</a>. Another possibility is that the game is corrupted or encrypted, that you have the wrong version of the game, that something is wrong with your touchHLE installation, or that your touchHLE version is outdated.
+
+<h3>When will titaniumHLE be able to run all iOS games?</h3>
+
+<p>Same time as touchHLE, perhaps. Both will slowly improve in compatibility over time, but the nature of its high-level emulation approach and the massive complexity of the task mean we will never achieve 100% compatibility.
+
+<h3>Why do I get an “App not installed.” error on my Android device when I try to install touchHLE?</h3>
+
+<p>The most common reason is that your Android device does not support 64-bit applications.
+
+<h3>Why doesn't my Android device support 64-bit apps? It has a 64-bit processor!</h3>
+
+<p>Yes, but Google in their infinite wisdom invented something called a “64-bit phone with a 32-bit-only userland”, and it sucks, and there's nothing we can do about it. This is also a problem plaguing other emulators. Sorry.
+
+<h3>Why doesn't titaniumHLE run on Android devices that don't support 64-bit apps?</h3>
+
+<p>It would be a lot of hassle for us to add support for them, and only cheap phones with poor performance lack 64-bit support. It's just not worth the effort for us.
+
+<h3>Why are there so many things you refuse to do?</h3>
+
+<p>Don't forget, it's just ONE guy working on this, alright?!
+
+</main>
